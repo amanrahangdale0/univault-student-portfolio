@@ -26,21 +26,6 @@ Just hit the demo buttons on the login page:
 
 Or, literally type `admin@anything.com` into the login box. If your email contains "admin", the system will bypass auth and drop you in as an evaluator. (We added this just for you).
 
-## Setup for Development
-If you want to spin this up locally:
-
-1. Clone it down.
-2. Run `npm install`
-3. Add your Firebase config to `.env.local`:
-   ```bash
-   VITE_FIREBASE_API_KEY="..."
-   VITE_FIREBASE_AUTH_DOMAIN="..."
-   VITE_FIREBASE_PROJECT_ID="..."
-   VITE_FIREBASE_STORAGE_BUCKET="..."
-   VITE_FIREBASE_MESSAGING_SENDER_ID="..."
-   VITE_FIREBASE_APP_ID="..."
-   ```
-4. Run `npm run dev`
 
 ## Why it looks like this
 We hate clutter. We stripped out all the neon gradients, heavy shadows, and "glassmorphism" that plagues modern web apps. It is pure monochrome black and white with subtle interactive geometry. We want the content to speak, not the UI container.
