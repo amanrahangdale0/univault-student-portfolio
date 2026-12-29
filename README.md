@@ -1,5 +1,7 @@
 # UniVault: The Verified Student Portfolio
 
+> UniVault is a student portfolio and achievement tracker. This version uses Firebase for authentication and its backend; it is a separate repository from the Supabase-based UniVault Fusion.
+
 Hey there! Welcome to UniVault. We built this because we were honestly tired of seeing students do incredible work outside the classroom—winning hackathons, leading sports teams, volunteering, building side projects—and having no actual verified way to prove it.
 
 Resumes are great, but they are static and unverified. LinkedIn is chaotic. We wanted a central, clean, and blazingly fast platform where students can log their achievements, faculty can verify them, and a beautiful portfolio is automatically generated.
