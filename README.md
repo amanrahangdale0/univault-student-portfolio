@@ -1,5 +1,9 @@
 # UniVault: The Verified Student Portfolio
 
+<img src="public/univault.png" width="52" height="52" alt="">
+
+[Live demo](https://univault-student-portfolio.vercel.app) · [Portfolio entry](https://amanrahangdale.vercel.app/univault/)
+
 > UniVault is a student portfolio and achievement tracker. This version uses Firebase for authentication and its backend; it is a separate repository from the Supabase-based UniVault Fusion.
 
 Hey there! Welcome to UniVault. We built this because we were honestly tired of seeing students do incredible work outside the classroom—winning hackathons, leading sports teams, volunteering, building side projects—and having no actual verified way to prove it.
@@ -42,3 +46,8 @@ _Made with strong coffee by Binary Brothers. © 2026_
 
 
 
+
+
+## Rights
+
+This repository is available for portfolio review. See [NOTICE](NOTICE) for attribution and rights.
